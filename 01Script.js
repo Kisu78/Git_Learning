@@ -6,3 +6,5 @@ console.log("Login Page Added")
 
 const footer = "Footer Added In Our Website"
 console.log(footer)
+const payment = "Integrated the Payment Gateway"
+console.log(payment)
